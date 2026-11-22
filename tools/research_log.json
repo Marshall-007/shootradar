@@ -112,5 +112,364 @@
     "note": ""
    }
   ]
+ },
+ {
+  "run_key": "research-2026-11-22",
+  "ran_at": "2026-11-22T22:33:28+02:00",
+  "added": 25,
+  "updated": 9,
+  "removed": 4,
+  "sources": [
+   {
+    "name": "Webtickets",
+    "kind": "research",
+    "status": "ok",
+    "found": 3,
+    "note": "Festival of Lights and 031 NYE event pages read; listings confirm Leon Bridges. The Brandy page failed to load."
+   },
+   {
+    "name": "Howler",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Piano People and Fatboy Slim Johannesburg (moved to Huddle Park) read. Cape Town and Durban Howler pages were not reached."
+   },
+   {
+    "name": "Ticketpro",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Day One Fest added; Gagasi FM Beach Fest now sold out. Gauteng and Cape Town searches were cut short."
+   },
+   {
+    "name": "Blu Blood",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Shreya Ghoshal (Pretoria) added; Sean Paul Pretoria confirmed."
+   },
+   {
+    "name": "Computicket",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Search results only, as instructed; they showed past events. King's Plate, Cape Town Met and Metro FM NYE tickets sell there."
+   },
+   {
+    "name": "Gauteng Tourism",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "J. Cole confirmed; nothing new for the window."
+   },
+   {
+    "name": "Time Out Johannesburg",
+    "kind": "research",
+    "status": "ok",
+    "found": 3,
+    "note": "Carols, lights and international-acts lists read."
+   },
+   {
+    "name": "Time Out Pretoria",
+    "kind": "research",
+    "status": "ok",
+    "found": 5,
+    "note": "Pretoria carols list (3 Nov) and Tyla's two Pretoria nights."
+   },
+   {
+    "name": "Time Out Cape Town",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Festive Lights switch-on, carols, festival and NYE lists read."
+   },
+   {
+    "name": "Time Out Durban",
+    "kind": "research",
+    "status": "ok",
+    "found": 6,
+    "note": "Summer festivals (19 Nov), NYE, carols and summer diary pages read."
+   },
+   {
+    "name": "What's On in Joburg",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Sean Paul and Kehlani confirmed. Several festival leads there are single-source and were not added."
+   },
+   {
+    "name": "Bizcommunity",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Kirstenbosch season article. The Women in Engineering conference listing now says it has been removed."
+   },
+   {
+    "name": "SunBet Arena",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Brandy page on Sun International's Time Square site read; other arena shows came through sellers and Time Out."
+   },
+   {
+    "name": "Sandton Convention Centre",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Southern Sun event pages read; nothing in the window. The full calendar page was not reached."
+   },
+   {
+    "name": "FNB Stadium",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "Not checked: the shared search limit ran out. J. Cole and Limp Bizkit confirmed through Gauteng Tourism and Big Concerts."
+   },
+   {
+    "name": "CTICC",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "ASLM 2026 added. IAOM MEA (23 to 26 Nov) and two smaller congresses also listed. January not checked."
+   },
+   {
+    "name": "GrandWest Grand Arena",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Kehlani confirmed. Brandy (14 Dec) seen but no times published. Sun International PDFs returned errors."
+   },
+   {
+    "name": "DHL Stadium",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Stormers v Bulls added; SVNS confirmed. No unauthorised cameras with detachable lenses."
+   },
+   {
+    "name": "Durban ICC",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Sean Paul confirmed. The venue's own events page was not found."
+   },
+   {
+    "name": "Moses Mabhida Stadium",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The venue's own events page was not reached; People's Park events confirmed through Time Out Durban and Ticketpro."
+   },
+   {
+    "name": "Kirstenbosch",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "SANBI's line-up page still shows 2025/26; 2026/27 dates came from Bizcommunity and Time Out."
+   },
+   {
+    "name": "Sun City (Sun International)",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Metro FM NYE party added. The Palace's NYE and Christmas dinners were not added."
+   },
+   {
+    "name": "Nedbank Golf Challenge",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Scorpion Kings beach party (4 Dec) added; NGC, +LIVE+ and Shimza confirmed."
+   },
+   {
+    "name": "SA Rugby",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "HSBC SVNS Cape Town confirmed."
+   },
+   {
+    "name": "URC fixtures (Sharks, Stormers and Bulls sites)",
+    "kind": "research",
+    "status": "ok",
+    "found": 3,
+    "note": "unitedrugby.com blocked automated reading and the Lions site sits behind a bot check. Host-union kick-off times used where the Bulls site differs."
+   },
+   {
+    "name": "RugbyPass fixture",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Lions v Bulls confirmed; the stadium is now 10bet Ellis Park."
+   },
+   {
+    "name": "EPCR and Planet Rugby (Champions Cup)",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Lions v Toulouse added. Bulls v Bath (9 Jan) and Stormers v Racing 92 (16 Jan) are also in the window."
+   },
+   {
+    "name": "PSL fixtures",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Soweto derbies fall outside the window; the Carling Knockout final date and venue were not published yet."
+   },
+   {
+    "name": "Cricket South Africa fixtures",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "No Proteas home internationals in the window. SA20 starts 17 Jan 2027 (first-week fixtures via SuperSport); Cricket SA's own site was not read."
+   },
+   {
+    "name": "Wits graduation dates",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "13 ceremonies, 7 to 11 Dec; Gordon Harris is the only permitted photographer."
+   },
+   {
+    "name": "UJ graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "2026 ceremonies ran March to September."
+   },
+   {
+    "name": "UP graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "LLM in Human Rights ceremony on 10 Dec is in UP's 2026 main dates; time and venue not published."
+   },
+   {
+    "name": "Unisa graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Spring 2026 ended 20 Oct; the only later ceremonies are abroad."
+   },
+   {
+    "name": "TUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Only April/May and October 2026 ceremonies."
+   },
+   {
+    "name": "UCT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Next ceremonies are autumn 2027 (20 to 25 Mar, provisional)."
+   },
+   {
+    "name": "UWC graduations",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The site blocks automated reading (bot check); December ceremonies are likely, check by hand."
+   },
+   {
+    "name": "CPUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Summer graduation on 10 Dec confirmed; venue and sessions not published."
+   },
+   {
+    "name": "UKZN graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "No dates in the window on the graduation page; the linked schedule could not be opened."
+   },
+   {
+    "name": "DUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Spring 2026 ran 16 to 17 Sep; no summer series."
+   },
+   {
+    "name": "Big Concerts",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Limp Bizkit page read. The Kehlani Cape Town page failed to load."
+   },
+   {
+    "name": "Briefly News",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Ndlala Grandeur and Shimza articles read. The Sean Paul Cape Town article failed to load."
+   },
+   {
+    "name": "Cape Town ETC",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Kehlani Cape Town confirmed; Tyla Cape Town added."
+   },
+   {
+    "name": "V&A Waterfront",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": ""
+   },
+   {
+    "name": "L'Ormarins King's Plate",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Tickets not on sale yet."
+   },
+   {
+    "name": "Racecoast",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Cape Town Met 2027 tickets on sale."
+   },
+   {
+    "name": "Atlantic Sun",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Tweede Nuwe Jaar 2027 date; 2026 crowd figures from the City of Cape Town."
+   },
+   {
+    "name": "ASLM 2026",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": ""
+   },
+   {
+    "name": "Science Forum South Africa",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "SFSA 2026 (2 to 4 Dec, CSIR ICC, Pretoria) not added: no times published yet."
+   },
+   {
+    "name": "Gallagher Convention Centre",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Next event is in March 2027."
+   },
+   {
+    "name": "Other news and listings",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "The Citizen, IOL, EWN, SuperSport, ESPN, TimesLIVE, The Rio Times, In Your Pocket and others used to cross-check dates and venues; nothing added from them alone."
+   }
+  ]
  }
 ]
