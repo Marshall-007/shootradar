@@ -1,102 +1,5 @@
 [
  {
-  "id": "wie-africa-2026",
-  "name": "Women in Engineering Africa Network Conference & Expo",
-  "cat": "business",
-  "city": "Johannesburg",
-  "venue": "NH Hotel Sandton",
-  "area": "Sandton",
-  "address": "Sandton, Johannesburg",
-  "start": "2026-11-25T07:00",
-  "end": "2026-11-27T16:00",
-  "endEst": false,
-  "days": 3,
-  "daily": "07:00–16:00 daily",
-  "crowd": {
-   "basis": "organiser",
-   "n": 150,
-   "text": "150+ delegates",
-   "note": "Organiser figure"
-  },
-  "ticket": {
-   "seller": "Intelligence Transfer Centre",
-   "url": "https://www.bizcommunity.com/event/17th-annual-women-in-engineering-africa-network-conference-expo-04451a",
-   "price": "R13,999 standard package (ex VAT)"
-  },
-  "source": {
-   "name": "Bizcommunity",
-   "url": "https://www.bizcommunity.com/event/17th-annual-women-in-engineering-africa-network-conference-expo-04451a"
-  },
-  "status": "verify",
-  "access": "invite",
-  "accessNote": "Delegates only. The main Bizcommunity listing was taken down before 22 Nov, so confirm with the organiser that it is going ahead.",
-  "tags": [
-   "Headshots",
-   "Networking"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 1,
-   "spend": 5
-  },
-  "outdoor": false,
-  "minors": false,
-  "tips": "A small, senior audience. Offer the organiser a headshot corner where delegates buy LinkedIn portraits.",
-  "organiser": {
-   "name": "Intelligence Transfer Centre",
-   "phone": "+27113262501",
-   "website": "https://www.intelligencetransferc.co.za",
-   "note": "Phone and website from the organiser's Bizcommunity company page. The exhibition listing is still up; the conference listing says it has been removed."
-  }
- },
- {
-  "id": "lions-bulls-2026",
-  "name": "Lions vs Bulls: URC Jukskei derby",
-  "cat": "sport",
-  "city": "Johannesburg",
-  "venue": "10bet Ellis Park (Ellis Park Stadium)",
-  "area": "Doornfontein",
-  "address": "Doornfontein, Johannesburg",
-  "start": "2026-12-05T14:30",
-  "end": "2026-12-05T16:30",
-  "endEst": true,
-  "show": "Kick-off 14:30",
-  "crowd": {
-   "basis": "capacity",
-   "n": 62567,
-   "text": "Up to 62,567",
-   "note": "Stadium capacity"
-  },
-  "ticket": {
-   "seller": "Lions Rugby ticketing",
-   "url": "https://www.rugbypass.com/live/bulls-vs-lions/?g=951223",
-   "price": "See official ticketing"
-  },
-  "source": {
-   "name": "RugbyPass fixture",
-   "url": "https://www.rugbypass.com/live/bulls-vs-lions/?g=951223"
-  },
-  "status": "on-sale",
-  "access": "accreditation",
-  "accessNote": "Pro cameras inside the stadium usually need media accreditation from the union. Fan walks and parking areas are open before kick-off.",
-  "tags": [
-   "Fans in team colours",
-   "Families"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 2,
-   "spend": 3
-  },
-  "outdoor": true,
-  "minors": true,
-  "tips": "Fans arrive early in jerseys and face paint; work the fan walk and parking areas before kick-off.",
-  "organiser": {
-   "name": "Lions Rugby Company",
-   "note": "Media accreditation goes through the union's communications team."
-  }
- },
- {
   "id": "jcole-2026",
   "name": "J. Cole: The Fall-Off World Tour",
   "cat": "concert",
@@ -118,7 +21,7 @@
   "ticket": {
    "seller": "Ticketmaster / Big Concerts",
    "url": "https://www.ticketmaster.co.za",
-   "price": "See Ticketmaster"
+   "price": "R715 to R6,319 (Time Out); most tickets sold, Hall of Fame Lounge VIP still available"
   },
   "source": {
    "name": "Gauteng Tourism",
@@ -168,7 +71,7 @@
   "ticket": {
    "seller": "Ticketmaster / Big Concerts",
    "url": "https://www.ticketmaster.co.za",
-   "price": "See Ticketmaster"
+   "price": "R395 to R3,468 (Time Out)"
   },
   "source": {
    "name": "Big Concerts",
@@ -247,101 +150,6 @@
   }
  },
  {
-  "id": "piano-people-jhb-2026",
-  "name": "Piano People Johannesburg",
-  "cat": "festival",
-  "city": "Johannesburg",
-  "venue": "Old Park Station",
-  "area": "Newtown",
-  "address": "140 Carr St, Newtown, Johannesburg",
-  "start": "2026-11-28T14:00",
-  "end": "2026-11-29T02:00",
-  "endEst": false,
-  "show": "Uncle Waffles, Focalistic, Dlala Thukzin, Oscar Mbo, Kelvin Momo and more",
-  "timeNote": "Park and Ride leaves Montecasino, Nelson Mandela Square, Gold Reef City and Mall of Africa at 14:00.",
-  "crowd": {
-   "basis": "estimate",
-   "size": "large",
-   "note": "No figure published"
-  },
-  "ticket": {
-   "seller": "Howler",
-   "url": "https://pianopeople.howler.co.za/events/piano-people-johannesburg-2026-f85a",
-   "price": "From R500; tables available"
-  },
-  "source": {
-   "name": "Howler",
-   "url": "https://pianopeople.howler.co.za/events/piano-people-johannesburg-2026-f85a"
-  },
-  "status": "on-sale",
-  "access": "ticket",
-  "accessNote": "18+ cashless festival. Camera rules are not stated; check with the organiser before bringing pro gear.",
-  "tags": [
-   "Amapiano",
-   "Dress-up",
-   "18+"
-  ],
-  "f": {
-   "glam": 4,
-   "celebs": 4,
-   "spend": 4
-  },
-  "outdoor": true,
-  "minors": false,
-  "tips": "The brand's first Johannesburg edition, with a dressed-up amapiano crowd from mid-afternoon. Work the Park and Ride drop-off and the entrance for group shots before sunset.",
-  "organiser": {
-   "name": "Anything Goes and Piano People",
-   "note": "Contact form on the Howler event site."
-  }
- },
- {
-  "id": "leon-bridges-jhb-2026",
-  "name": "Leon Bridges: The Happiness Anytime Tour",
-  "cat": "concert",
-  "city": "Johannesburg",
-  "venue": "Marks Park",
-  "area": "Emmarentia",
-  "address": "46 Orange Rd, Emmarentia, Johannesburg",
-  "start": "2026-11-28T14:00",
-  "end": "2026-11-28T21:00",
-  "endEst": false,
-  "show": "Support from BCUC and Wandile Mbambeni",
-  "crowd": {
-   "basis": "estimate",
-   "size": "medium",
-   "note": "No figure published"
-  },
-  "ticket": {
-   "seller": "Webtickets",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1602821096",
-   "price": "From R795 (excl. fees)"
-  },
-  "source": {
-   "name": "Time Out Johannesburg",
-   "url": "https://www.timeout.com/johannesburg/news/win-tickets-to-see-leon-bridges-live-in-johannesburg-110626"
-  },
-  "status": "on-sale",
-  "access": "ticket",
-  "accessNote": "Ticketed open-air show; check camera rules with the promoter before bringing a big lens.",
-  "tags": [
-   "Soul",
-   "Couples",
-   "Golden hour"
-  ],
-  "f": {
-   "glam": 3,
-   "celebs": 3,
-   "spend": 4
-  },
-  "outdoor": true,
-  "minors": false,
-  "tips": "An afternoon park show that runs into golden hour: offer couple and friend-group portraits on the lawns before the headline set.",
-  "organiser": {
-   "name": "BreakOut Events",
-   "note": "Promoter; no media contact published."
-  }
- },
- {
   "id": "fatboy-slim-jhb-2026",
   "name": "Fatboy Slim Johannesburg",
   "cat": "festival",
@@ -352,7 +160,7 @@
   "start": "2026-12-12T12:00",
   "end": "2026-12-12T22:00",
   "endEst": false,
-  "timeNote": "Moved from James & Ethel Gray Park to Huddle Park; some listings still show the old venue.",
+  "timeNote": "Moved from James & Ethel Gray Park to Huddle Park; some listings, including What's On in Joburg, still show the old venue.",
   "crowd": {
    "basis": "estimate",
    "size": "large",
@@ -361,7 +169,7 @@
   "ticket": {
    "seller": "Howler",
    "url": "https://fatboyslim.howler.co.za/events/fatboy-slim-johannesburg-2026-df20",
-   "price": "R500 to R700 general; VIP and tables up to R2,500; limited tickets left"
+   "price": "From R1,000 (Time Out, 18 Nov); limited tickets left"
   },
   "source": {
    "name": "Howler",
@@ -386,7 +194,8 @@
   "organiser": {
    "name": "Anything Goes",
    "note": "Contact form on the Howler event site."
-  }
+  },
+  "show": "Fatboy Slim with Abby Nurock, Dean Fuel, Indigo and Ryan Dent"
  },
  {
   "id": "lions-toulouse-2026",
@@ -438,53 +247,343 @@
   }
  },
  {
-  "id": "sean-paul-pta-2026",
-  "name": "Sean Paul Live",
+  "id": "jack-white-jhb-2026",
+  "name": "Jack White",
   "cat": "concert",
-  "city": "Pretoria",
-  "venue": "SunBet Arena, Time Square",
-  "area": "Menlyn",
-  "address": "209 Aramist Ave, Waterkloof Glen, Pretoria",
-  "start": "2026-12-04T18:00",
-  "end": "2026-12-04T23:00",
-  "endEst": true,
-  "doors": "Doors 18:00",
-  "show": "Support 20:00; Sean Paul 21:00",
+  "city": "Johannesburg",
+  "venue": "The Old Park Station",
+  "area": "Newtown",
+  "address": "140 Carr St, Newtown, Johannesburg",
+  "start": "2026-12-11T17:00",
+  "end": "2026-12-11T23:00",
+  "endEst": false,
+  "doors": "Gates 17:00",
+  "show": "Concert 19:00; openers Shameless and The Tazers",
   "crowd": {
-   "basis": "capacity",
-   "n": 8500,
-   "text": "Up to 8,500",
-   "note": "Arena seating capacity"
+   "basis": "estimate",
+   "size": "medium",
+   "note": "No figure published"
   },
   "ticket": {
-   "seller": "Blu Blood Tickets",
-   "url": "https://blubloodtickets.com",
-   "price": "From R750"
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1601089614",
+   "price": "From R1,695 (plus R35 booking fee)"
   },
   "source": {
-   "name": "What's On in Joburg",
-   "url": "https://whatsoninjoburg.com/?p=269741"
+   "name": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1601089614"
+  },
+  "organiser": {
+   "name": "Breakout Events",
+   "website": "https://breakout.events/jack-white-2026/",
+   "note": "No phone or email published; social media only."
   },
   "status": "on-sale",
   "access": "accreditation",
-  "accessNote": "Pro cameras inside the arena need promoter approval. Time Square's plaza and restaurants are outside the arena.",
+  "accessNote": "The ticket page bans professional photographic and video equipment, so pro cameras need promoter accreditation. No under-5s; under-18s must be with a parent or guardian.",
   "tags": [
-   "Celebrities",
-   "Party crowd"
+   "Rock crowd",
+   "Street style"
   ],
   "f": {
-   "glam": 3,
+   "glam": 2,
+   "celebs": 4,
+   "spend": 4
+  },
+  "outdoor": false,
+  "minors": true,
+  "tips": "His first South African show. Pro cameras are banned inside, so shoot fans arriving from 17:00 and offer portraits outside the venue."
+ },
+ {
+  "id": "kaytranada-jhb-2026",
+  "name": "KAYTRANADA: Back to Nada",
+  "cat": "concert",
+  "city": "Johannesburg",
+  "venue": "Nasrec",
+  "area": "Nasrec",
+  "address": "Nasrec Rd, cnr Rand Show Rd, Nasrec, Johannesburg",
+  "start": "2026-12-20T17:00",
+  "end": "2026-12-20T23:59",
+  "endEst": false,
+  "show": "KAYTRANADA with Lou Phelps, MCHLSN and four more acts",
+  "timeNote": "A pregame for Milk + Cookies Music Week; set times are not published.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Howler",
+   "url": "https://ticket.howler.co.za/events/kaytranada-back-to-nada-johannesburg-dd06",
+   "price": "From R1,199 (Time Out)"
+  },
+  "source": {
+   "name": "Howler",
+   "url": "https://ticket.howler.co.za/events/kaytranada-back-to-nada-johannesburg-dd06?utm_campaign=Milk+and+Cookies+Music+Week%27s+Listing+Page&utm_medium=Web&utm_source=Organiser+Listing+Pages"
+  },
+  "organiser": {
+   "name": "Milk and Cookies Music Week",
+   "website": "https://ticket.howler.co.za/organisers/24214",
+   "note": "No organiser contact published; Howler handles ticket queries."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "18+ ticketed show. Camera rules are not stated; check with the organiser before bringing pro gear.",
+  "tags": [
+   "Dance crowd",
+   "Fashion-forward crowd",
+   "18+"
+  ],
+  "f": {
+   "glam": 4,
    "celebs": 4,
    "spend": 4
   },
   "outdoor": false,
   "minors": false,
-  "tips": "Doors at 18:00 and the headliner at 21:00 leave a long window for foyer portraits.",
+  "tips": "A Sunday-night dance party with a dressed-up crowd. Work the queue and entrance before dark, and ask the organiser before shooting inside."
+ },
+ {
+  "id": "proteas-eng-test1-2026",
+  "name": "Proteas v England: 1st Test",
+  "cat": "sport",
+  "city": "Johannesburg",
+  "venue": "DP World Wanderers Stadium",
+  "area": "Illovo",
+  "address": "Corlett Dr, Illovo, Johannesburg",
+  "start": "2026-12-17T10:00",
+  "end": "2026-12-21T17:30",
+  "endEst": true,
+  "days": 5,
+  "daily": "Play from 10:00 each day, Thu 17 to Mon 21 Dec",
+  "timeNote": "Close of play is an estimate. The ECB confirms the three-Test series; the T20Is were dropped from the tour.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424",
+   "price": "See Cricket South Africa"
+  },
+  "source": {
+   "name": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424"
+  },
   "organiser": {
-   "name": "Blu Blood",
-   "website": "https://blubloodtickets.com",
-   "note": "Promoter and ticket seller for the tour."
-  }
+   "name": "Cricket South Africa",
+   "website": "https://cricket.co.za"
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Ticketed Test match; pro cameras inside the ground usually need media accreditation from Cricket South Africa.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "Holiday crowd"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "England's touring fans and the Wanderers' grass banks make for colourful crowd shots. The weekend days, 19 and 20 Dec, should be the busiest."
+ },
+ {
+  "id": "soweto-in-colours-nye-2026",
+  "name": "Soweto in Colours Countdown (15th edition)",
+  "cat": "festival",
+  "city": "Johannesburg",
+  "venue": "Amphitheatre at Soweto Theatre",
+  "area": "Jabulani, Soweto",
+  "address": "Cnr Bolani Link and Bolani Rd, Jabulani, Soweto",
+  "start": "2026-12-31T18:00",
+  "end": "2027-01-01T05:00",
+  "endEst": false,
+  "show": "11 DJs and 4 MCs (not named yet); countdown at midnight",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1465940832",
+   "price": "R250 until 30 Dec; R300 at the gate"
+  },
+  "source": {
+   "name": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1465940832"
+  },
+  "organiser": {
+   "name": "Joburg Theatre (Soweto Theatre)",
+   "website": "https://sowetotheatre.com"
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "No under-18s. Camera rules are not stated; check with the organiser before bringing pro gear.",
+  "tags": [
+   "New Year's Eve",
+   "Party crowd",
+   "18+"
+  ],
+  "f": {
+   "glam": 4,
+   "celebs": 2,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": false,
+  "tips": "An 11-hour open-air countdown in Soweto. Shoot groups in their outfits before dark, then midnight portraits with flash."
+ },
+ {
+  "id": "kyalami-24h-2027",
+  "name": "Michelin 24H Kyalami",
+  "cat": "sport",
+  "city": "Johannesburg",
+  "venue": "Kyalami Grand Prix Circuit",
+  "area": "Kyalami, Midrand",
+  "address": "Cnr R55 and Allandale Rd, Kyalami, Midrand",
+  "start": "2027-01-08T10:30",
+  "end": "2027-01-10T14:00",
+  "endEst": false,
+  "days": 3,
+  "daily": "Fri 8: free practice 10:30, qualifying 14:00 to 16:30, pit walk 17:15, night practice 19:30 to 21:00. Sat 9: drivers' parade 10:45, grid walk 12:00, race start 13:00. Sun 10: finish 13:00, podium 13:00 to 14:00",
+  "timeNote": "Schedule from The Citizen (13 Oct). Time Out lists 09:00 each day, which may be gate opening. The race runs through Saturday night.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Howler",
+   "url": "https://24hkyalami.howler.co.za/events/24-hours-of-kyalami-7697",
+   "price": "Fan Village R250 (Fri), R400 (Sat and Sun), R630 weekend; with grandstand from R375; pit walk R400; grid walk R800"
+  },
+  "source": {
+   "name": "The Citizen",
+   "url": "https://www.citizen.co.za/motoring/kyalami-24-hours-ticket-prices/"
+  },
+  "organiser": {
+   "name": "Creventic (Michelin 24H Series)",
+   "note": "Dutch promoter of the series; no local media contact published."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Ticketed; children under 12 get in free with an adult. Pit lane and grid access need the separate walk tickets.",
+  "tags": [
+   "Motorsport",
+   "Night shoot",
+   "Families"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 2,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The first Michelin 24H race in Africa. The grid walk and the night stint under lights are the standout shots; buy the pit or grid walk ticket for close access."
+ },
+ {
+  "id": "lions-exeter-2027",
+  "name": "Lions vs Exeter Chiefs: Investec Champions Cup",
+  "cat": "sport",
+  "city": "Johannesburg",
+  "venue": "10bet Ellis Park (Ellis Park Stadium)",
+  "area": "Doornfontein",
+  "address": "Doornfontein, Johannesburg",
+  "start": "2027-01-16T15:00",
+  "end": "2027-01-16T17:00",
+  "endEst": true,
+  "show": "Kick-off 15:00",
+  "timeNote": "Planet Rugby lists 15:00 local (13:00 GMT); SA Rugby magazine also gives 3pm.",
+  "crowd": {
+   "basis": "capacity",
+   "n": 62567,
+   "text": "Up to 62,567",
+   "note": "Stadium capacity"
+  },
+  "ticket": {
+   "seller": "Lions Rugby ticketing",
+   "url": "https://www.epcrugby.com/champions-cup/clubs/emirates-lions/fixtures-results",
+   "price": "See official ticketing"
+  },
+  "source": {
+   "name": "Planet Rugby",
+   "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
+  },
+  "organiser": {
+   "name": "Lions Rugby Company",
+   "note": "Media accreditation goes through the union's communications team."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Pro cameras inside the stadium usually need media accreditation from the union. Fan walks and parking areas are open before kick-off.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "European giants"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The Lions' last home pool game of the Champions Cup. Shoot fans on the fan walk and in the parking areas before kick-off."
+ },
+ {
+  "id": "sa20-jsk-sec-2027",
+  "name": "SA20: Joburg Super Kings vs Sunrisers Eastern Cape",
+  "cat": "sport",
+  "city": "Johannesburg",
+  "venue": "DP World Wanderers Stadium",
+  "area": "Illovo",
+  "address": "Corlett Dr, Illovo, Johannesburg",
+  "start": "2027-01-23T17:30",
+  "end": "2027-01-23T21:30",
+  "endEst": true,
+  "show": "First ball 17:30",
+  "timeNote": "End time is an estimate for a T20 match.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "SA20 ticketing",
+   "url": "https://mobi.supersport.com/cricket/news/578a7b1a-0b98-43dd-a1f4-02bf3cbac5ff/repeat-of-2026-final-opens-the-2027-sa20-season",
+   "price": "Not stated in the fixture release"
+  },
+  "source": {
+   "name": "SuperSport",
+   "url": "https://mobi.supersport.com/cricket/news/578a7b1a-0b98-43dd-a1f4-02bf3cbac5ff/repeat-of-2026-final-opens-the-2027-sa20-season"
+  },
+  "organiser": {
+   "name": "SA20 League",
+   "note": "No media contact in the fixture release."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Ticketed T20 match; pro cameras inside the ground usually need media accreditation.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "Night shoot"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A Saturday-night T20 at the Wanderers in the first week of SA20. Shoot families and fans in team colours on the banks as the floodlights take over at sunset."
  },
  {
   "id": "live-pta-2026",
@@ -553,8 +652,8 @@
   },
   "ticket": {
    "seller": "Ticketmaster",
-   "url": "https://www.ticketmaster.co.za",
-   "price": "See Ticketmaster"
+   "url": "https://www.ticketmaster.co.za/event/the-kehlani-world-tour-south-africa-tickets/1434250696",
+   "price": "From R800 (Time Out)"
   },
   "source": {
    "name": "What's On in Joburg",
@@ -583,53 +682,6 @@
   }
  },
  {
-  "id": "carols-pta-2026",
-  "name": "SPAR Carols by Candlelight",
-  "cat": "festive",
-  "city": "Pretoria",
-  "venue": "SunBet Arena, Time Square",
-  "area": "Menlyn",
-  "address": "209 Aramist Ave, Waterkloof Glen, Pretoria",
-  "start": "2026-12-19T19:00",
-  "end": "2026-12-19T20:30",
-  "endEst": true,
-  "show": "Time TBC (19:00–20:30 last year)",
-  "crowd": {
-   "basis": "capacity",
-   "n": 8500,
-   "text": "Up to 8,500",
-   "note": "Arena seating capacity"
-  },
-  "ticket": {
-   "seller": "To be announced",
-   "url": "https://www.timeout.com/johannesburg/music/where-to-see-christmas-lights-and-sing-carols-in-pretoria-this-festive-season",
-   "price": "TBC"
-  },
-  "source": {
-   "name": "Time Out",
-   "url": "https://www.timeout.com/johannesburg/music/where-to-see-christmas-lights-and-sing-carols-in-pretoria-this-festive-season"
-  },
-  "status": "tbc",
-  "access": "ticket",
-  "accessNote": "Family event; check camera rules with the organiser.",
-  "tags": [
-   "Families",
-   "Festive"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 2,
-   "spend": 3
-  },
-  "outdoor": false,
-  "minors": true,
-  "tips": "Candlelight makes warm family portraits. Every child needs a parent's consent before you photograph them.",
-  "organiser": {
-   "name": "SunBet Arena, Time Square",
-   "note": "Ask the venue which promoter handles media for this show."
-  }
- },
- {
   "id": "candlelight-vtm-2026",
   "name": "Candlelight: Christmas Classics",
   "cat": "festive",
@@ -648,7 +700,7 @@
   },
   "ticket": {
    "seller": "Fever",
-   "url": "https://feverup.com",
+   "url": "https://feverup.com/m/627886",
    "price": "From R395"
   },
   "source": {
@@ -657,7 +709,7 @@
   },
   "status": "on-sale",
   "access": "ticket",
-  "accessNote": "Ticketed concert; ask before photographing inside.",
+  "accessNote": "Ticketed concert for ages 8 and up (under-16s with an adult); ask before photographing inside.",
   "tags": [
    "Couples",
    "Date night",
@@ -696,7 +748,7 @@
   },
   "ticket": {
    "seller": "At the gate (15 Dec through Tixsa)",
-   "url": "https://www.timeout.com/pretoria/music/where-to-see-christmas-lights-and-sing-carols-in-pretoria-this-festive-season",
+   "url": "https://tickets.tixsa.co.za/event/jakaranda-kinderhuis-liggiefees-2026",
    "price": "R100 adults; R60 children aged 3 to 18 and pensioners; 15 Dec ticketed separately"
   },
   "source": {
@@ -725,55 +777,6 @@
   }
  },
  {
-  "id": "shreya-ghoshal-pta-2026",
-  "name": "Shreya Ghoshal: The Unstoppable Tour",
-  "cat": "concert",
-  "city": "Pretoria",
-  "venue": "SunBet Arena, Time Square",
-  "area": "Menlyn",
-  "address": "209 Aramist Ave, Waterkloof Glen, Pretoria",
-  "start": "2026-12-05T18:00",
-  "end": "2026-12-05T23:00",
-  "endEst": true,
-  "doors": "Doors 18:00 (subject to change)",
-  "show": "Show 20:00",
-  "crowd": {
-   "basis": "capacity",
-   "n": 8500,
-   "text": "Up to 8,500",
-   "note": "Arena seating capacity"
-  },
-  "ticket": {
-   "seller": "Blu Blood Tickets",
-   "url": "https://blubloodtickets.com/music/181/shreya-ghoshal-the-unstoppable-tour",
-   "price": "R450 to R6,000; most tiers sold out"
-  },
-  "source": {
-   "name": "Blu Blood Tickets",
-   "url": "https://blubloodtickets.com/music/181/shreya-ghoshal-the-unstoppable-tour"
-  },
-  "status": "on-sale",
-  "access": "accreditation",
-  "accessNote": "Professional audio or video recording is banned inside. Children aged 2 and up need their own ticket.",
-  "tags": [
-   "Bollywood",
-   "Families",
-   "Dress-up"
-  ],
-  "f": {
-   "glam": 4,
-   "celebs": 4,
-   "spend": 4
-  },
-  "outdoor": false,
-  "minors": true,
-  "tips": "A near sell-out with a dressed-up family crowd: arrive with the doors and offer family portraits in the Time Square plaza before the 20:00 start.",
-  "organiser": {
-   "name": "Peace Homes Development (presenter)",
-   "note": "Tickets through Blu Blood; no media contact published."
-  }
- },
- {
   "id": "ndlala-grandeur-2026",
   "name": "Ndlala Grandeur Season 1",
   "cat": "glam",
@@ -785,8 +788,8 @@
   "end": "2026-12-20T23:00",
   "endEst": true,
   "days": 5,
-  "daily": "Doors 15:00 daily. Wed 16 Tamar Braxton; Thu 17 DVSN with Changing Faces; Fri 18 Keith Sweat and Jac Ross; Sat 19 Yung Miami; Sun 20 Chanté Moore and Eric Benét",
-  "timeNote": "Show times are not published. An earlier EWN report gave four nights (16 to 19 Dec).",
+  "daily": "Doors 15:00 daily. Wed 16 Tamar Braxton; Thu 17 DVSN with Changing Faces; Fri 18 Keith Sweat and Jac Ross; Sat 19 Yung Miami (Time Out on 1 Dec lists Saturday as still to be announced); Sun 20 Chanté Moore and Eric Benét",
+  "timeNote": "Show times are not published. Beauty in Black actors Ricco Ross, Nicole Murphy, Crystle Stewart, Bernice Burgos and Delicia Cordon host on different nights.",
   "crowd": {
    "basis": "estimate",
    "size": "medium",
@@ -795,7 +798,7 @@
   "ticket": {
    "seller": "Ndlala Arena",
    "url": "https://ndlalaarena.co.za",
-   "price": "From R2,000 a night; up to R14,000"
+   "price": "From R2,000 a night (five packages, Bronze to Diamond)"
   },
   "source": {
    "name": "Briefly News",
@@ -845,7 +848,7 @@
   "ticket": {
    "seller": "Webtickets and Pick n Pay",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1599045141",
-   "price": "R950 to R2,850"
+   "price": "From R950; Fri 18 Dec is sold out"
   },
   "source": {
    "name": "Sun International (Time Square)",
@@ -872,7 +875,8 @@
    "phone": "+27120035919",
    "email": "tsq@suninternational.com",
    "note": "Venue enquiry line and email from the event page."
-  }
+  },
+  "timeNote": "Fri 18 Dec is marked sold out on the Sun International page (6 Dec)."
  },
  {
   "id": "tyla-pta-2027",
@@ -887,7 +891,7 @@
   "endEst": true,
   "days": 2,
   "daily": "Two shows, Fri 8 and Sat 9 Jan; show 20:00 (What's On in Joburg)",
-  "show": "Uncle Waffles is headline support",
+  "show": "Show 20:00; Uncle Waffles is headline support and Liquideep joins the South African leg",
   "timeNote": "The 9 Jan show moved here from the Nasrec Expo Centre; existing tickets were transferred.",
   "crowd": {
    "basis": "capacity",
@@ -926,98 +930,150 @@
   }
  },
  {
-  "id": "ngc-2026",
-  "name": "Nedbank Golf Challenge 2026",
-  "cat": "sport",
-  "city": "Sun City",
-  "venue": "Gary Player Country Club, Sun City Resort",
-  "area": "Pilanesberg",
-  "address": "R556, Sun City, North West",
-  "start": "2026-12-03T07:00",
-  "end": "2026-12-06T18:30",
+  "id": "wav-festival-pta-2027",
+  "name": "WAV Festival: Ty Dolla $ign",
+  "cat": "festival",
+  "city": "Pretoria",
+  "venue": "SunBet Arena, Time Square",
+  "area": "Menlyn",
+  "address": "209 Aramist Ave, Waterkloof Glen, Pretoria",
+  "start": "2027-01-03T18:00",
+  "end": "2027-01-03T23:00",
   "endEst": true,
-  "days": 4,
-  "daily": "Gates from about 07:00 (Pro-Am 1–2 Dec)",
+  "show": "From 18:00: Ty Dolla $ign, kwn and Odeal, with Lordkez, Lusanda and Xowie",
   "crowd": {
-   "basis": "estimate",
-   "size": "large",
-   "note": "Daily spectator numbers not published"
+   "basis": "capacity",
+   "n": 8500,
+   "text": "Up to 8,500",
+   "note": "Arena seating capacity"
   },
   "ticket": {
-   "seller": "Official NGC tickets (Ticketpro)",
-   "url": "https://tickets.nedbankgolfchallenge.com/event/pro-am-day-1-tuesday-4wn9j9",
-   "price": "Pro-Am from R250; hospitality from R7,500"
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1604246509",
+   "price": "R749 to R2,299 (general standing, reserved seating and golden circle)"
   },
   "source": {
-   "name": "Nedbank Golf Challenge",
-   "url": "https://nedbankgolfchallenge.com/sponsorship-opportunities/"
+   "name": "Time Out Pretoria",
+   "url": "https://www.timeout.com/pretoria/news/wav-festival-112726"
   },
-  "status": "on-sale",
-  "access": "ticket",
-  "accessNote": "Spectator tickets. The spectator guide allows photos with flash off but lists cameras as prohibited on tournament days, so expect phone-only shooting on the course unless you are accredited.",
-  "tags": [
-   "Affluent crowd",
-   "Hospitality",
-   "Celebrities"
-  ],
-  "f": {
-   "glam": 3,
-   "celebs": 4,
-   "spend": 5
-  },
-  "outdoor": true,
-  "minors": true,
-  "tips": "A high-spending crowd and busy hospitality suites; spectators want photos with the Sun City backdrop. Stay off the fairways during play.",
   "organiser": {
-   "name": "Nedbank Golf Challenge (Sun International)",
-   "website": "https://nedbankgolfchallenge.com"
-  }
- },
- {
-  "id": "live-ngc-2026",
-  "name": "+LIVE+ at Nedbank Golf Challenge",
-  "cat": "concert",
-  "city": "Sun City",
-  "venue": "Sun City Superbowl",
-  "area": "Sun City",
-  "address": "Sun City Resort, R556, North West",
-  "start": "2026-12-05T16:30",
-  "end": "2026-12-05T22:00",
-  "endEst": false,
-  "show": "Starts 16:30",
-  "crowd": {
-   "basis": "estimate",
-   "size": "medium",
-   "note": "No figure published"
-  },
-  "ticket": {
-   "seller": "Official NGC tickets",
-   "url": "https://tickets.nedbankgolfchallenge.com/event/live-at-nedbank-golf-challenge-q3i43u",
-   "price": "See listing"
-  },
-  "source": {
-   "name": "NGC tickets",
-   "url": "https://tickets.nedbankgolfchallenge.com/event/live-at-nedbank-golf-challenge-q3i43u"
+   "name": "WAV Festival",
+   "note": "Organiser not named in the announcement; no media contact published."
   },
   "status": "on-sale",
   "access": "accreditation",
-  "accessNote": "Indoor concert; pro cameras need promoter approval.",
+  "accessNote": "Pro cameras inside need promoter approval.",
   "tags": [
-   "Dressed-up crowd",
-   "Couples"
+   "R&B",
+   "Fashion-forward crowd",
+   "Celebrities"
   ],
   "f": {
-   "glam": 3,
-   "celebs": 3,
+   "glam": 4,
+   "celebs": 4,
    "spend": 4
   },
   "outdoor": false,
-  "minors": false,
-  "tips": "The golf crowd becomes a concert crowd; shoot couples around the resort before 16:30.",
+  "minors": true,
+  "tips": "The festival's Pretoria debut on a Sunday night. Shoot outfits and couples on the Time Square plaza before the 18:00 start."
+ },
+ {
+  "id": "proteas-eng-test2-2026",
+  "name": "Proteas v England: 2nd Test (Boxing Day)",
+  "cat": "sport",
+  "city": "Pretoria",
+  "venue": "SuperSport Park",
+  "area": "Centurion",
+  "address": "SuperSport Park, Centurion",
+  "start": "2026-12-26T10:00",
+  "end": "2026-12-30T17:30",
+  "endEst": true,
+  "days": 5,
+  "daily": "Play from 10:00 each day, Sat 26 to Wed 30 Dec",
+  "timeNote": "Close of play is an estimate.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424",
+   "price": "See Cricket South Africa"
+  },
+  "source": {
+   "name": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424"
+  },
   "organiser": {
-   "name": "Nedbank Golf Challenge (Sun International)",
-   "website": "https://nedbankgolfchallenge.com"
-  }
+   "name": "Cricket South Africa",
+   "website": "https://cricket.co.za"
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Ticketed Test match; pro cameras inside the ground usually need media accreditation from Cricket South Africa.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "Holiday crowd"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The Boxing Day Test brings holiday crowds who picnic on the grass banks. Shoot families and fans in team colours on the first two days."
+ },
+ {
+  "id": "bulls-bath-2027",
+  "name": "Bulls vs Bath: Investec Champions Cup",
+  "cat": "sport",
+  "city": "Pretoria",
+  "venue": "Loftus Versfeld",
+  "area": "Arcadia",
+  "address": "Kirkness St, Arcadia, Pretoria",
+  "start": "2027-01-09T17:15",
+  "end": "2027-01-09T19:15",
+  "endEst": true,
+  "show": "Kick-off 17:15",
+  "timeNote": "Planet Rugby lists 17:15 local (15:15 GMT); SA Rugby magazine also gives 5:15pm.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Vodacom Bulls ticketing",
+   "url": "https://bullsrugby.co.za",
+   "price": "See official ticketing"
+  },
+  "source": {
+   "name": "Planet Rugby",
+   "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
+  },
+  "organiser": {
+   "name": "Vodacom Bulls",
+   "website": "https://bullsrugby.co.za",
+   "note": "No media contact published."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Pro cameras inside the stadium usually need media accreditation from the union. The stadium surrounds are open before kick-off.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "European giants"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The Bulls' only Champions Cup home game in the window. Shoot fans in team colours outside Loftus in the golden hour before kick-off."
  },
  {
   "id": "shimza-ngc-2026",
@@ -1067,54 +1123,6 @@
   }
  },
  {
-  "id": "scorpion-kings-ngc-2026",
-  "name": "Sunbet Beach Party with Scorpion Kings at Nedbank Golf Challenge",
-  "cat": "concert",
-  "city": "Sun City",
-  "venue": "Valley of the Waves, Sun City Resort",
-  "area": "Sun City",
-  "address": "Sun City Resort, R556, North West",
-  "start": "2026-12-04T16:30",
-  "end": "2026-12-05T00:00",
-  "endEst": false,
-  "show": "Starts 16:30",
-  "timeNote": "One news report gave 3 Dec; the official ticket page says Fri 4 Dec.",
-  "crowd": {
-   "basis": "estimate",
-   "size": "large",
-   "note": "No figure published"
-  },
-  "ticket": {
-   "seller": "Official NGC tickets (Ticketpro)",
-   "url": "https://tickets.nedbankgolfchallenge.com/event/beach-party-with-scorpion-kings-live-at-nedbank--a51rye",
-   "price": "General access includes resort entry; VVIP pods with bar tabs"
-  },
-  "source": {
-   "name": "NGC tickets",
-   "url": "https://tickets.nedbankgolfchallenge.com/event/beach-party-with-scorpion-kings-live-at-nedbank--a51rye"
-  },
-  "status": "on-sale",
-  "access": "ticket",
-  "accessNote": "Ticketed beach party; VVIP pods are 18+. No food, drinks or cooler boxes; check camera rules on your ticket.",
-  "tags": [
-   "Amapiano",
-   "Pool party",
-   "Celebrities"
-  ],
-  "f": {
-   "glam": 4,
-   "celebs": 4,
-   "spend": 5
-  },
-  "outdoor": true,
-  "minors": false,
-  "tips": "The golf week's first big party, at the wave pool from late afternoon. Shoot VVIP pods and groups in the golden light before sunset.",
-  "organiser": {
-   "name": "Nedbank Golf Challenge (Sun International)",
-   "website": "https://nedbankgolfchallenge.com"
-  }
- },
- {
   "id": "metro-fm-nye-sun-city-2026",
   "name": "Metro FM Tap Into 2027: New Year's Eve Party",
   "cat": "festival",
@@ -1134,7 +1142,7 @@
   "ticket": {
    "seller": "Computicket",
    "url": "https://www.suninternational.com/sun-city/events/metro-fm-tap",
-   "price": "From R350; selling fast"
+   "price": "From R350; VIP R1,199"
   },
   "source": {
    "name": "Sun International (Sun City)",
@@ -1163,152 +1171,53 @@
   }
  },
  {
-  "id": "kb-freshlyground-2026",
-  "name": "Kirstenbosch Summer Sunset Concert: Booshle G and Freshlyground",
+  "id": "night-of-praise-suncity-2026",
+  "name": "Night of Praise",
   "cat": "concert",
-  "city": "Cape Town",
-  "venue": "Kirstenbosch National Botanical Garden",
-  "area": "Newlands",
-  "address": "Rhodes Drive, Newlands, Cape Town",
-  "start": "2026-11-29T16:00",
-  "end": "2026-11-29T19:30",
+  "city": "Sun City",
+  "venue": "Superbowl, Sun City Resort",
+  "area": "Sun City",
+  "address": "Sun City Resort, R556, North West",
+  "start": "2026-12-16T14:00",
+  "end": "2026-12-16T19:00",
   "endEst": true,
-  "doors": "Gates 16:00",
-  "show": "Concert 17:15",
-  "timeNote": "Series times: gates 16:00, concerts 17:15 unless stated.",
+  "show": "Lebo Sekgobela, Omega Khunou, Sbu Noah, Puleng March, Mmatema, Bucy Radebe, Winnie Mashaba and more, plus a surprise act",
+  "timeNote": "Starts 14:00 on the Day of Reconciliation public holiday; the end time is an estimate.",
   "crowd": {
    "basis": "estimate",
    "size": "large",
-   "note": "Lawn concert; no figure published"
+   "note": "No figure published"
   },
   "ticket": {
    "seller": "Webtickets",
-   "url": "https://www.webtickets.co.za",
-   "price": "See Webtickets"
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1602741697",
+   "price": "From R250"
   },
   "source": {
-   "name": "Bizcommunity",
-   "url": "https://www.bizcommunity.com/article/mi-casa-lira-and-mango-groove-headline-kirstenboschs-34th-summer-concert-season-639951a"
+   "name": "Sun International (Sun City)",
+   "url": "https://www.suninternational.com/sun-city/events/night-of-praise"
+  },
+  "organiser": {
+   "name": "Sun City Resort (Sun International)",
+   "phone": "+27117807855",
+   "note": "Central reservations line from the Sun City events page."
   },
   "status": "on-sale",
   "access": "ticket",
-  "accessNote": "Ticketed garden concert; check the venue's camera rules before bringing a big lens.",
+  "accessNote": "Ticketed gospel concert in an indoor arena; ask the organiser before bringing pro cameras inside.",
   "tags": [
+   "Gospel",
    "Families",
-   "Picnics",
-   "Golden hour"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 2,
-   "spend": 3
-  },
-  "outdoor": true,
-  "minors": true,
-  "tips": "A singalong crowd. Arrive with the gates to catch groups setting up their picnics in the best light.",
-  "organiser": {
-   "name": "Kirstenbosch National Botanical Garden (SANBI)",
-   "note": "Tickets through Webtickets; ask the garden about camera rules."
-  }
- },
- {
-  "id": "sean-paul-cpt-2026",
-  "name": "Sean Paul with Scorpion Kings",
-  "cat": "concert",
-  "city": "Cape Town",
-  "venue": "Grand Arena, GrandWest",
-  "area": "Goodwood",
-  "address": "1 Jakes Gerwel Dr, Goodwood, Cape Town",
-  "start": "2026-12-03T18:00",
-  "end": "2026-12-03T23:00",
-  "endEst": true,
-  "doors": "Doors 18:00 (promoter listing)",
-  "show": "Sean Paul ~21:00",
-  "crowd": {
-   "basis": "capacity",
-   "n": 7000,
-   "text": "Up to 7,000",
-   "note": "Grand Arena capacity"
-  },
-  "ticket": {
-   "seller": "Blu Blood Tickets",
-   "url": "https://blubloodtickets.com",
-   "price": "From R750"
-  },
-  "source": {
-   "name": "Briefly News",
-   "url": "https://briefly.co.za/entertainment/celebrities/257416-scorpion-kings-join-sean-paul-cape-town-grandwest-show-december/"
-  },
-  "status": "on-sale",
-  "access": "accreditation",
-  "accessNote": "Pro cameras inside need promoter approval; the casino complex is outside the arena.",
-  "tags": [
-   "Celebrities",
-   "Amapiano",
-   "Party crowd"
+   "Dressed-up crowd"
   ],
   "f": {
    "glam": 3,
-   "celebs": 5,
-   "spend": 4
+   "celebs": 4,
+   "spend": 3
   },
   "outdoor": false,
-  "minors": false,
-  "tips": "Scorpion Kings on the bill brings a big amapiano crowd. Shoot the GrandWest entrance and foyer.",
-  "organiser": {
-   "name": "Blu Blood",
-   "website": "https://blubloodtickets.com",
-   "note": "Promoter and ticket seller for the tour."
-  }
- },
- {
-  "id": "svns-cpt-2026",
-  "name": "HSBC SVNS Cape Town (Sevens)",
-  "cat": "sport",
-  "city": "Cape Town",
-  "venue": "DHL Stadium",
-  "area": "Green Point",
-  "address": "Fritz Sonnenberg Rd, Green Point, Cape Town",
-  "start": "2026-12-05T09:00",
-  "end": "2026-12-06T20:00",
-  "endEst": true,
-  "days": 2,
-  "daily": "Matches from about 09:00 (est.)",
-  "crowd": {
-   "basis": "capacity",
-   "n": 58310,
-   "text": "Up to 58,310",
-   "note": "Cape Town Stadium capacity"
-  },
-  "ticket": {
-   "seller": "Ticketmaster",
-   "url": "https://www.ticketmaster.co.za",
-   "price": "See Ticketmaster"
-  },
-  "source": {
-   "name": "SA Rugby",
-   "url": "https://springboks.rugby/video-hub/hsbc-svns-cape-town-cape-towns-biggest-party-is-back-5-6-december-2026"
-  },
-  "status": "on-sale",
-  "access": "accreditation",
-  "accessNote": "Pro gear inside the stadium needs accreditation; the Fan Walk and Green Point Park are public.",
-  "tags": [
-   "Fancy dress",
-   "Party crowd",
-   "Fan zones"
-  ],
-  "f": {
-   "glam": 5,
-   "celebs": 3,
-   "spend": 4
-  },
-  "outdoor": true,
   "minors": true,
-  "tips": "Cape Town's biggest dress-up weekend: costume groups want photos all day. Work the Fan Walk and Green Point Park.",
-  "organiser": {
-   "name": "SA Rugby",
-   "website": "https://springboks.rugby"
-  }
+  "tips": "A public-holiday gospel concert with a dressed-up family crowd. Offer family and group portraits near the Superbowl entrance before the 14:00 start."
  },
  {
   "id": "kehlani-cpt-2026",
@@ -1332,7 +1241,7 @@
   "ticket": {
    "seller": "Ticketmaster",
    "url": "https://www.ticketmaster.co.za",
-   "price": "See Ticketmaster"
+   "price": "From R915 (Sun International)"
   },
   "source": {
    "name": "Big Concerts",
@@ -1358,54 +1267,6 @@
    "website": "https://www.bigconcerts.co.za",
    "phone": "+27117597215",
    "note": "Phone as listed by Music In Africa. Photo passes go to accredited media only."
-  }
- },
- {
-  "id": "cpt-festive-lights-2026",
-  "name": "Cape Town Festive Lights Switch-On",
-  "cat": "festive",
-  "city": "Cape Town",
-  "venue": "Grand Parade and Adderley Street",
-  "area": "City centre",
-  "address": "Grand Parade and Adderley Street, Cape Town",
-  "start": "2026-11-29T16:00",
-  "end": "2026-11-29T22:00",
-  "endEst": false,
-  "show": "Nasty C, Liquideep, Jazzwrld and Thukuthela, Dee Koala and more",
-  "timeNote": "Six hours of free entertainment; allow time for road closures and parking restrictions.",
-  "crowd": {
-   "basis": "estimate",
-   "size": "large",
-   "note": "Free public event; no figure published"
-  },
-  "ticket": {
-   "seller": "Free public event",
-   "url": "https://www.timeout.com/cape-town/news/nasty-c-liquideep-and-more-cape-towns-festive-lights-switch-on-line-up-revealed-103026",
-   "price": "Free"
-  },
-  "source": {
-   "name": "Time Out Cape Town",
-   "url": "https://www.timeout.com/cape-town/news/nasty-c-liquideep-and-more-cape-towns-festive-lights-switch-on-line-up-revealed-103026"
-  },
-  "status": "free",
-  "access": "open",
-  "accessNote": "Free public event: no ticket or accreditation needed.",
-  "tags": [
-   "Free entry",
-   "Families",
-   "Christmas lights"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 3,
-   "spend": 2
-  },
-  "outdoor": true,
-  "minors": true,
-  "tips": "Thousands gather for the moment the Adderley Street lights come on. Shoot families in the last light, then switch to flash for portraits under the lights.",
-  "organiser": {
-   "name": "City of Cape Town",
-   "note": "No event contact published."
   }
  },
  {
@@ -1470,8 +1331,8 @@
   "start": "2026-12-31T18:00",
   "end": "2027-01-01T01:00",
   "endEst": false,
-  "show": "Five-minute fireworks display over the harbour at midnight",
-  "timeNote": "Best views from Quay 5, the Flag Pole Terrace, Pierhead Deck, Clock Tower and Robben Island Gateway.",
+  "show": "Main stage: Ami Faku, Will Linley, Cameron Ward, DJ Shezzy K and GoldFish, hosted by Carl Wastie; five-minute fireworks over the harbour at midnight",
+  "timeNote": "Stage views from Quay 5, the Flag Pole Terrace, Pierhead Deck, Clock Tower and Robben Island Gateway; screens at the Amphitheatre, Alfred Square and UCB Square. Parking is limited and MyCiTi runs an adjusted schedule.",
   "crowd": {
    "basis": "estimate",
    "size": "huge",
@@ -1484,7 +1345,7 @@
   },
   "source": {
    "name": "V&A Waterfront",
-   "url": "https://www.waterfront.co.za/events/nye-celebration-at-the-va-waterfront-2026-12-31"
+   "url": "https://www.waterfront.co.za/new-years-eve-celebration"
   },
   "status": "free",
   "access": "open",
@@ -1529,8 +1390,8 @@
   },
   "ticket": {
    "seller": "Webtickets",
-   "url": "https://www.webtickets.co.za",
-   "price": "See Webtickets"
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1604867490",
+   "price": "R550 (Time Out)"
   },
   "source": {
    "name": "Bizcommunity",
@@ -1710,10 +1571,10 @@
   "venue": "Hollywoodbets Kenilworth Racecourse",
   "area": "Kenilworth",
   "address": "Cnr Rosemead Ave and Wetton Rd, Kenilworth, Cape Town",
-  "start": "2027-01-09T12:00",
+  "start": "2027-01-09T11:00",
   "end": "2027-01-09T23:00",
   "endEst": false,
-  "timeNote": "Event runs 12:00 to 23:00; gate and first-race times are not published yet.",
+  "timeNote": "Approximate timings from the official site. Best Dressed and Best Hat competitions open at 12:00; prizes are presented at about 18:00 to 18:15.",
   "crowd": {
    "basis": "estimate",
    "size": "large",
@@ -1721,14 +1582,14 @@
   },
   "ticket": {
    "seller": "Computicket (via the official site)",
-   "url": "https://lormarinskingsplate.co.za",
-   "price": "Not announced yet"
+   "url": "https://lormarinskingsplate.co.za/?p=609",
+   "price": "Hospitality from R600 (Style Village) to R4,000 (Stud Members Club) per person; general access on Computicket"
   },
   "source": {
    "name": "L'Ormarins King's Plate",
    "url": "https://lormarinskingsplate.co.za/?p=311"
   },
-  "status": "tbc",
+  "status": "on-sale",
   "access": "ticket",
   "accessNote": "No under-18s. Blue and white dress code, with Best Dressed and Best Hat awards. Check camera rules with the organiser.",
   "tags": [
@@ -1746,8 +1607,12 @@
   "tips": "Cape Town's most dressed-up race day, all in blue and white. Shoot hats and outfits at the entrance and around the best-dressed judging.",
   "organiser": {
    "name": "L'Ormarins King's Plate",
-   "website": "https://lormarinskingsplate.co.za"
-  }
+   "website": "https://lormarinskingsplate.co.za",
+   "email": "media@racecoast.co.za",
+   "note": "Media enquiries go to Race Coast."
+  },
+  "doors": "Gates 11:00",
+  "show": "Race 1 at 12:25; King's Plate (Grade 1) at 16:45; after-party from 18:30"
  },
  {
   "id": "cpt-met-2027",
@@ -1799,51 +1664,497 @@
   }
  },
  {
-  "id": "gagasi-2026",
-  "name": "Gagasi FM Beach Fest (13th edition)",
-  "cat": "festival",
-  "city": "Durban",
-  "venue": "Moses Mabhida People's Park",
-  "area": "Stamford Hill",
-  "address": "65 Masabalala Yengwa Ave, Durban",
-  "start": "2026-12-05T10:00",
-  "end": "2026-12-06T00:00",
-  "endEst": false,
-  "doors": "Gates 10:00",
+  "id": "live-kirstenbosch-2026",
+  "name": "+LIVE+ at Kirstenbosch",
+  "cat": "concert",
+  "city": "Cape Town",
+  "venue": "Kirstenbosch National Botanical Garden",
+  "area": "Newlands",
+  "address": "Rhodes Drive, Newlands, Cape Town",
+  "start": "2026-12-08T18:00",
+  "end": "2026-12-09T21:00",
+  "endEst": true,
+  "days": 2,
+  "daily": "Tue 8 Dec (sold out) and Wed 9 Dec (added date); listed at 18:00 both nights",
+  "timeNote": "Gate and end times are not published; the end time is an estimate.",
   "crowd": {
-   "basis": "press",
-   "n": 12000,
-   "text": "12,000+",
-   "note": "Reported annual attendance (Berea Mail, 2025)"
+   "basis": "estimate",
+   "size": "medium",
+   "note": "Limited-capacity shows; no figure published"
   },
   "ticket": {
-   "seller": "Ticketpro",
-   "url": "https://shop.ticketpro.co.za/event/13th-annual-gagasi-fm-beach-fest-rmdoa4",
-   "price": "Sold out on Ticketpro (22 Nov); no tickets at the gate"
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1593368056",
+   "price": "From R995; 8 Dec sold out, limited tickets for 9 Dec"
   },
   "source": {
-   "name": "Time Out Durban",
-   "url": "https://www.timeout.com/durban/music/the-best-summer-festivals-in-durban"
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/music/live-at-kirstenbosch-national-botanical-garden"
+  },
+  "organiser": {
+   "name": "Kirstenbosch National Botanical Garden (venue)",
+   "note": "Promoter not named on the listing; tickets through Webtickets."
   },
   "status": "on-sale",
   "access": "ticket",
-  "accessNote": "18+ ticketed festival, now sold out. Check camera rules on your ticket.",
+  "accessNote": "Ticketed garden concert; picnics allowed. Check camera rules with the garden before bringing a big lens.",
   "tags": [
-   "Amapiano",
-   "Dress-up",
-   "18+"
+   "90s rock fans",
+   "Picnics",
+   "Couples"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "Midweek rock shows on the Kirstenbosch lawns. Offer picnic group portraits with the mountain behind them before the band starts."
+ },
+ {
+  "id": "cape-open-air-2026",
+  "name": "Cape Open Air: Jeremy Loops",
+  "cat": "festival",
+  "city": "Cape Town",
+  "venue": "Muizenberg Park",
+  "area": "Muizenberg",
+  "address": "Muizenberg Park, Muizenberg, Cape Town",
+  "start": "2026-12-12T12:00",
+  "end": "2026-12-12T20:00",
+  "endEst": false,
+  "doors": "Gates 12:00",
+  "show": "Jeremy Loops headlines; Bongeziwe Mabandla confirmed, more acts to come",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1605817290",
+   "price": "From R265 (plus R35 booking fee); under-6s free"
+  },
+  "source": {
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/news/jeremy-loops-brings-cape-open-air-back-to-muizenberg-this-summer-102326"
+  },
+  "organiser": {
+   "name": "Cape Open Air",
+   "website": "https://capeopenair.co.za/",
+   "note": "Led by Jeremy Loops; no media contact published."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Family-friendly ticketed festival; picnics, blankets and camping chairs allowed, but no outside alcohol or drinks.",
+  "tags": [
+   "Families",
+   "Picnics",
+   "Golden hour"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A family picnic festival a short walk from Muizenberg beach. Offer family portraits in the late-afternoon light, with a parent's consent for every child."
+ },
+ {
+  "id": "brandy-cpt-2026",
+  "name": "Brandy: All White Soul Sessions (Cape Town)",
+  "cat": "concert",
+  "city": "Cape Town",
+  "venue": "Grand Arena, GrandWest",
+  "area": "Goodwood",
+  "address": "1 Jakes Gerwel Dr, Acacia Park, Cape Town",
+  "start": "2026-12-14T18:00",
+  "end": "2026-12-14T23:00",
+  "endEst": true,
+  "show": "Listed at 18:00",
+  "crowd": {
+   "basis": "capacity",
+   "n": 7000,
+   "text": "Up to 7,000",
+   "note": "Grand Arena capacity"
+  },
+  "ticket": {
+   "seller": "Webtickets and Pick n Pay",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1599044977",
+   "price": "R1,450 to R1,950"
+  },
+  "source": {
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/music/brandy"
+  },
+  "organiser": {
+   "name": "Remoakantse Holdings (promoter); GrandWest",
+   "phone": "+27215057777",
+   "email": "grandwest@suninternational.com",
+   "note": "Venue enquiry line and email from the Sun International event page."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Pro cameras inside need promoter approval.",
+  "tags": [
+   "R&B",
+   "All-white theme",
+   "Couples"
   ],
   "f": {
    "glam": 4,
    "celebs": 4,
+   "spend": 4
+  },
+  "outdoor": false,
+  "minors": false,
+  "tips": "The Cape Town night of Brandy's all-white tour, three days before Pretoria. White outfits stand out against the casino lights: shoot couples in the foyer before the show."
+ },
+ {
+  "id": "stormers-lions-2026",
+  "name": "Stormers vs Lions: URC derby",
+  "cat": "sport",
+  "city": "Cape Town",
+  "venue": "DHL Stadium",
+  "area": "Green Point",
+  "address": "Fritz Sonnenberg Rd, Green Point, Cape Town",
+  "start": "2026-12-19T16:00",
+  "end": "2026-12-19T18:00",
+  "endEst": true,
+  "show": "Kick-off 16:00",
+  "timeNote": "Planet Rugby lists 14:00 UK time (16:00 in South Africa); its 'ITA & SA' column says 15:00, which ignores the December time difference. Confirm on the Stormers' site.",
+  "crowd": {
+   "basis": "capacity",
+   "n": 58310,
+   "text": "Up to 58,310",
+   "note": "Cape Town Stadium capacity"
+  },
+  "ticket": {
+   "seller": "Stormers Tickets Hub (Ticketmaster)",
+   "url": "https://stormers.co.za/tickets-hub/",
+   "price": "See the Tickets Hub; tickets must be in the Stormers app wallet"
+  },
+  "source": {
+   "name": "Planet Rugby",
+   "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+  },
+  "organiser": {
+   "name": "DHL Stormers",
+   "website": "https://stormers.co.za",
+   "note": "No media contact published."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "DHL Stadium bans unauthorised cameras with detachable lenses; pro gear needs accreditation. The fan zone and Fan Walk are outside the gates.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "Derby"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
    "spend": 3
   },
   "outdoor": true,
-  "minors": false,
-  "tips": "A 14-hour day with no gate sales, so the crowd is there all day. Groups set up camp chairs: sell group photos.",
+  "minors": true,
+  "tips": "A pre-Christmas South African derby. Shoot fan groups in both teams' colours on the Fan Walk and in the fan zone before kick-off."
+ },
+ {
+  "id": "proteas-eng-test3-2027",
+  "name": "Proteas v England: 3rd Test (New Year)",
+  "cat": "sport",
+  "city": "Cape Town",
+  "venue": "Newlands Cricket Ground",
+  "area": "Newlands",
+  "address": "Newlands, Cape Town",
+  "start": "2027-01-03T10:30",
+  "end": "2027-01-07T18:00",
+  "endEst": true,
+  "days": 5,
+  "daily": "Play from 10:30 each day, Sun 3 to Thu 7 Jan",
+  "timeNote": "Close of play is an estimate.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424",
+   "price": "See Cricket South Africa"
+  },
+  "source": {
+   "name": "Cricket South Africa",
+   "url": "https://cricket.co.za/?p=14424"
+  },
   "organiser": {
-   "name": "Gagasi FM"
-  }
+   "name": "Cricket South Africa",
+   "website": "https://cricket.co.za"
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Ticketed Test match; pro cameras inside the ground usually need media accreditation from Cricket South Africa.",
+  "tags": [
+   "Fans in team colours",
+   "Holiday crowd",
+   "Landmark backdrop"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 3,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The New Year Test at Newlands, with Table Mountain behind the ground. Shoot fans on the grass banks in the morning light; day one falls on a holiday Sunday."
+ },
+ {
+  "id": "stormers-racing92-2027",
+  "name": "Stormers vs Racing 92: Investec Champions Cup",
+  "cat": "sport",
+  "city": "Cape Town",
+  "venue": "DHL Stadium",
+  "area": "Green Point",
+  "address": "Fritz Sonnenberg Rd, Green Point, Cape Town",
+  "start": "2027-01-16T17:15",
+  "end": "2027-01-16T19:15",
+  "endEst": true,
+  "show": "Kick-off 17:15",
+  "timeNote": "Planet Rugby lists 17:15 local; SA Rugby magazine also gives 5:15pm.",
+  "crowd": {
+   "basis": "capacity",
+   "n": 58310,
+   "text": "Up to 58,310",
+   "note": "Cape Town Stadium capacity"
+  },
+  "ticket": {
+   "seller": "Stormers Tickets Hub (Ticketmaster)",
+   "url": "https://stormers.co.za/tickets-hub/",
+   "price": "See the Tickets Hub; tickets must be in the Stormers app wallet"
+  },
+  "source": {
+   "name": "Planet Rugby",
+   "url": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
+  },
+  "organiser": {
+   "name": "DHL Stormers",
+   "website": "https://stormers.co.za",
+   "note": "No media contact published."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "DHL Stadium bans unauthorised cameras with detachable lenses; pro gear needs accreditation. The fan zone and Fan Walk are outside the gates.",
+  "tags": [
+   "Fans in team colours",
+   "Families",
+   "European giants"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "Paris club Racing 92 visit on a Saturday evening. Shoot fans on the Fan Walk in the golden hour before kick-off."
+ },
+ {
+  "id": "kb-lira-2026",
+  "name": "Kirstenbosch Summer Sunset Concert: Lira",
+  "cat": "concert",
+  "city": "Cape Town",
+  "venue": "Kirstenbosch National Botanical Garden",
+  "area": "Newlands",
+  "address": "Rhodes Drive, Newlands, Cape Town",
+  "start": "2026-12-27T16:00",
+  "end": "2026-12-27T19:00",
+  "endEst": false,
+  "doors": "Gates 16:00",
+  "show": "Music 17:15 to 19:00",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "Lawn concert; no figure published"
+  },
+  "ticket": {
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za",
+   "price": "R260 to R550 across the series"
+  },
+  "source": {
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/news/cape-town-is-about-to-get-lit-kirstenbosch-summer-sunset-concerts-returns-110526"
+  },
+  "organiser": {
+   "name": "Kirstenbosch National Botanical Garden (SANBI)",
+   "note": "Tickets through Webtickets or the Kirstenbosch ticket office; ask the garden about camera rules."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Ticketed garden concert; picnics allowed. Check camera rules with the garden before bringing a big lens.",
+  "tags": [
+   "Picnics",
+   "Families",
+   "Golden hour"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 3,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A holiday-week Sunday picnic concert. Shoot picnic groups and couples between 16:00 gates and 17:15, while the light is soft on the lawns."
+ },
+ {
+  "id": "kb-kurt-darren-2027",
+  "name": "Kirstenbosch Summer Sunset Concert: Kurt Darren and Me & Mr Green",
+  "cat": "concert",
+  "city": "Cape Town",
+  "venue": "Kirstenbosch National Botanical Garden",
+  "area": "Newlands",
+  "address": "Rhodes Drive, Newlands, Cape Town",
+  "start": "2027-01-10T16:00",
+  "end": "2027-01-10T19:00",
+  "endEst": false,
+  "doors": "Gates 16:00",
+  "show": "Music 17:15 to 19:00",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "Lawn concert; no figure published"
+  },
+  "ticket": {
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za",
+   "price": "R260 to R550 across the series"
+  },
+  "source": {
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/news/cape-town-is-about-to-get-lit-kirstenbosch-summer-sunset-concerts-returns-110526"
+  },
+  "organiser": {
+   "name": "Kirstenbosch National Botanical Garden (SANBI)",
+   "note": "Tickets through Webtickets or the Kirstenbosch ticket office; ask the garden about camera rules."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Ticketed garden concert; picnics allowed. Check camera rules with the garden before bringing a big lens.",
+  "tags": [
+   "Picnics",
+   "Families",
+   "Golden hour"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A sing-along Sunday crowd on the lawns. Offer group portraits on picnic blankets before the music starts at 17:15."
+ },
+ {
+  "id": "kb-will-linley-2027",
+  "name": "Kirstenbosch Summer Sunset Concert: Will Linley (Valentine's Day)",
+  "cat": "concert",
+  "city": "Cape Town",
+  "venue": "Kirstenbosch National Botanical Garden",
+  "area": "Newlands",
+  "address": "Rhodes Drive, Newlands, Cape Town",
+  "start": "2027-02-14T16:00",
+  "end": "2027-02-14T19:00",
+  "endEst": false,
+  "doors": "Gates 16:00",
+  "show": "Music 17:15 to 19:00",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "Lawn concert; no figure published"
+  },
+  "ticket": {
+   "seller": "Webtickets",
+   "url": "https://www.webtickets.co.za",
+   "price": "R260 to R550 across the series"
+  },
+  "source": {
+   "name": "Time Out Cape Town",
+   "url": "https://www.timeout.com/cape-town/news/cape-town-is-about-to-get-lit-kirstenbosch-summer-sunset-concerts-returns-110526"
+  },
+  "organiser": {
+   "name": "Kirstenbosch National Botanical Garden (SANBI)",
+   "note": "Tickets through Webtickets or the Kirstenbosch ticket office; ask the garden about camera rules."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Ticketed garden concert; picnics allowed. Check camera rules with the garden before bringing a big lens.",
+  "tags": [
+   "Couples",
+   "Picnics",
+   "Golden hour"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 3,
+   "spend": 4
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "The Valentine's Day concert: couples picnic on the lawns. Offer couple portraits with the mountain behind them before the 17:15 start."
+ },
+ {
+  "id": "mining-indaba-2027",
+  "name": "Investing in African Mining Indaba 2027",
+  "cat": "business",
+  "city": "Cape Town",
+  "venue": "CTICC",
+  "area": "Foreshore",
+  "address": "1 Lower Long St, Cape Town",
+  "start": "2027-02-08T08:30",
+  "end": "2027-02-11T13:00",
+  "endEst": false,
+  "days": 4,
+  "daily": "Event and exhibition: Mon 8 Feb 08:30 to 19:00; Tue 9 and Wed 10 08:30 to 18:00; Thu 11 08:30 to 13:00",
+  "timeNote": "Badge collection opens Sat 6 Feb (12:00 to 18:00) and Sun 7 Feb (10:00 to 19:00).",
+  "crowd": {
+   "basis": "organiser",
+   "n": 12000,
+   "text": "12,000+",
+   "note": "Organiser's delegate figure; the year is not stated"
+  },
+  "ticket": {
+   "seller": "Mining Indaba registration",
+   "url": "https://miningindaba.com/event-information",
+   "price": "Delegate passes; see the official site"
+  },
+  "source": {
+   "name": "Mining Indaba",
+   "url": "https://miningindaba.com/event-information"
+  },
+  "organiser": {
+   "name": "Hyve (Mining Indaba)",
+   "phone": "+442038559557",
+   "website": "https://www.miningindaba.com",
+   "note": "Delegate helpline from the event page; the site has a PR and media page for press enquiries."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Delegate badges are needed inside the CTICC; photographers need media accreditation or a client's delegate pass.",
+  "tags": [
+   "Networking",
+   "Headshots",
+   "Speakers"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 3,
+   "spend": 5
+  },
+  "outdoor": false,
+  "minors": false,
+  "tips": "Four days of mining executives, investors and officials. Pitch headshots and stand photos to exhibitors before the event, and shoot arrivals at the CTICC entrance."
  },
  {
   "id": "sean-paul-dbn-2026",
@@ -1915,7 +2226,7 @@
   },
   "ticket": {
    "seller": "Webtickets",
-   "url": "https://www.webtickets.co.za",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1604242563",
    "price": "R250–R2,100"
   },
   "source": {
@@ -2035,54 +2346,6 @@
   "organiser": {
    "name": "eThekwini Municipality",
    "note": "Public event; no organiser permission needed on the beachfront."
-  }
- },
- {
-  "id": "sharks-stormers-2026",
-  "name": "Sharks vs Stormers: URC derby",
-  "cat": "sport",
-  "city": "Durban",
-  "venue": "Hollywoodbets Kings Park",
-  "area": "Stamford Hill",
-  "address": "12 Isaiah Ntshangase Rd, Stamford Hill, Durban",
-  "start": "2026-12-05T17:00",
-  "end": "2026-12-05T19:00",
-  "endEst": true,
-  "show": "Kick-off 17:00",
-  "crowd": {
-   "basis": "estimate",
-   "size": "large",
-   "note": "No figure published"
-  },
-  "ticket": {
-   "seller": "Sharks tickets (Ticketpro)",
-   "url": "https://tickets.thesharks.co.za/event/2026-2027-sharks-vodacom-urc-fixture-3-nyrn0a",
-   "price": "From R95; some stands sold out; match-day prices 10% higher"
-  },
-  "source": {
-   "name": "Sharks Rugby",
-   "url": "https://sharksrugby.co.za/pages/matches/hollywoodbets-sharks-vs-dhl-stormers"
-  },
-  "status": "on-sale",
-  "access": "accreditation",
-  "accessNote": "Pro cameras inside the stadium usually need media accreditation from the union. Parking areas and the stadium surrounds are open before kick-off.",
-  "tags": [
-   "Fans in team colours",
-   "Families",
-   "Derby"
-  ],
-  "f": {
-   "glam": 2,
-   "celebs": 2,
-   "spend": 3
-  },
-  "outdoor": true,
-  "minors": true,
-  "tips": "A coast-to-coast derby on a summer evening, the same day as Gagasi FM Beach Fest. Shoot fans tailgating in the parking areas from mid-afternoon.",
-  "organiser": {
-   "name": "Hollywoodbets Sharks",
-   "website": "https://sharksrugby.co.za",
-   "note": "No media contact published on the match page."
   }
  },
  {
@@ -2227,6 +2490,197 @@
    "name": "Afrotainment Project Management",
    "note": "Organiser named on Ticketpro; no contact published."
   }
+ },
+ {
+  "id": "carling-ko-final-2026",
+  "name": "Carling Knockout final: Orlando Pirates vs Kaizer Chiefs",
+  "cat": "sport",
+  "city": "Durban",
+  "venue": "Moses Mabhida Stadium",
+  "area": "Stamford Hill",
+  "address": "Masabalala Yengwa Ave, Stamford Hill, Durban",
+  "start": "2026-12-12T15:30",
+  "end": "2026-12-12T17:30",
+  "endEst": true,
+  "show": "Kick-off 15:30",
+  "timeNote": "Gate times are not published. The final moved to Durban because FNB Stadium hosts a concert that day.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "huge",
+   "note": "Sold out (EWN, 2 Dec); no figure published"
+  },
+  "ticket": {
+   "seller": "Open Tickets",
+   "url": "http://www.opentickets.co.za/",
+   "price": "R150; sold out"
+  },
+  "source": {
+   "name": "EWN",
+   "url": "https://www.ewn.co.za/2026/12/02/soweto-derby-carling-knockout-cup-final-sold-out"
+  },
+  "organiser": {
+   "name": "Premier Soccer League (PSL)",
+   "website": "https://psl.co.za",
+   "note": "No media contact in the announcement."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Sold-out stadium final: pro cameras inside need PSL media accreditation. The stadium precinct outside is public.",
+  "tags": [
+   "Derby",
+   "Fans in team colours"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 4,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A rare Soweto derby cup final, played in Durban. Chiefs and Pirates fans gather around the stadium for hours before kick-off: shoot the colours and face paint outside."
+ },
+ {
+  "id": "sharks-lions-2027",
+  "name": "Sharks vs Lions: URC derby",
+  "cat": "sport",
+  "city": "Durban",
+  "venue": "Hollywoodbets Kings Park",
+  "area": "Stamford Hill",
+  "address": "12 Isaiah Ntshangase Rd, Stamford Hill, Durban",
+  "start": "2027-01-02T17:00",
+  "end": "2027-01-02T19:00",
+  "endEst": true,
+  "show": "Kick-off 17:00",
+  "timeNote": "Planet Rugby lists 15:00 UK time (17:00 in South Africa); its 'ITA & SA' column says 16:00, which ignores the December time difference. Confirm on the Sharks' site.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "Sharks tickets",
+   "url": "https://sharksrugby.co.za",
+   "price": "See the Sharks' ticketing"
+  },
+  "source": {
+   "name": "Planet Rugby",
+   "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+  },
+  "organiser": {
+   "name": "Hollywoodbets Sharks",
+   "website": "https://sharksrugby.co.za",
+   "note": "No media contact published."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Pro cameras inside the stadium usually need media accreditation from the union. Parking areas and the stadium surrounds are open before kick-off.",
+  "tags": [
+   "Fans in team colours",
+   "Holiday crowd",
+   "Derby"
+  ],
+  "f": {
+   "glam": 2,
+   "celebs": 2,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A holiday-season derby the day after New Year. Fans arrive in jerseys for golden-hour group shots before the 17:00 kick-off."
+ },
+ {
+  "id": "summerdaze-nye-dbn-2026",
+  "name": "Summerdaze NYE Durban",
+  "cat": "festival",
+  "city": "Durban",
+  "venue": "Beachwood Beach",
+  "area": "Durban North",
+  "address": "Beachwood Beach, Durban North",
+  "start": "2026-12-31T15:00",
+  "end": "2027-01-01T02:00",
+  "endEst": false,
+  "show": "Fireworks at midnight",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "uTickets",
+   "url": "https://utickets.app/events/summerdaze",
+   "price": "From R250; R1,200 for a group of six"
+  },
+  "source": {
+   "name": "Time Out Durban",
+   "url": "https://www.timeout.com/durban/things-to-do/the-best-new-years-eve-events-in-durban-2026-2027"
+  },
+  "organiser": {
+   "name": "Summerdaze (presented by KWV)",
+   "note": "No contact published."
+  },
+  "status": "on-sale",
+  "access": "ticket",
+  "accessNote": "Ticketed beach party; the age limit and camera rules are not stated, so check with the organiser.",
+  "tags": [
+   "New Year's Eve",
+   "Party crowd",
+   "Fireworks"
+  ],
+  "f": {
+   "glam": 4,
+   "celebs": 2,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "An 11-hour beach party with fireworks over the sea at midnight. Shoot groups in daylight, then switch to flash for countdown portraits."
+ },
+ {
+  "id": "sa20-dsg-pc-2027",
+  "name": "SA20: Durban's Super Giants vs Pretoria Capitals",
+  "cat": "sport",
+  "city": "Durban",
+  "venue": "Kingsmead",
+  "area": "Kingsmead",
+  "address": "Kingsmead Stadium, Durban",
+  "start": "2027-01-23T13:00",
+  "end": "2027-01-23T17:00",
+  "endEst": true,
+  "show": "First ball 13:00",
+  "timeNote": "End time is an estimate for a T20 match.",
+  "crowd": {
+   "basis": "estimate",
+   "size": "large",
+   "note": "No figure published"
+  },
+  "ticket": {
+   "seller": "SA20 ticketing",
+   "url": "https://mobi.supersport.com/cricket/news/578a7b1a-0b98-43dd-a1f4-02bf3cbac5ff/repeat-of-2026-final-opens-the-2027-sa20-season",
+   "price": "Not stated in the fixture release"
+  },
+  "source": {
+   "name": "SuperSport",
+   "url": "https://mobi.supersport.com/cricket/news/578a7b1a-0b98-43dd-a1f4-02bf3cbac5ff/repeat-of-2026-final-opens-the-2027-sa20-season"
+  },
+  "organiser": {
+   "name": "SA20 League",
+   "note": "No media contact in the fixture release."
+  },
+  "status": "on-sale",
+  "access": "accreditation",
+  "accessNote": "Ticketed T20 match; pro cameras inside the ground usually need media accreditation.",
+  "tags": [
+   "Fans in team colours",
+   "Families"
+  ],
+  "f": {
+   "glam": 3,
+   "celebs": 3,
+   "spend": 3
+  },
+  "outdoor": true,
+  "minors": true,
+  "tips": "A Saturday-afternoon T20 in the first week of SA20. Shoot families and fans in team colours on the grass banks."
  },
  {
   "id": "wits-grad-dec-2026",

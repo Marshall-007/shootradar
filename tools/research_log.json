@@ -471,5 +471,350 @@
     "note": "The Citizen, IOL, EWN, SuperSport, ESPN, TimesLIVE, The Rio Times, In Your Pocket and others used to cross-check dates and venues; nothing added from them alone."
    }
   ]
+ },
+ {
+  "run_key": "research-2026-12-06",
+  "ran_at": "2026-12-06T22:31:35+02:00",
+  "added": 25,
+  "updated": 15,
+  "removed": 16,
+  "sources": [
+   {
+    "name": "Webtickets",
+    "kind": "research",
+    "status": "ok",
+    "found": 3,
+    "note": "Jack White and Soweto in Colours Countdown added; Festival of Lights confirmed. A Joyous NYE (Carnival City, Brakpan) and Word N Sound Festival (Market Theatre) read but not added."
+   },
+   {
+    "name": "Howler",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "KAYTRANADA added; Fatboy Slim Johannesburg confirmed at Huddle Park. The Fatboy Slim Cape Town link was too long to fetch and the MCQP launch-party page was refused."
+   },
+   {
+    "name": "Ticketpro",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Search results showed only past events (FACT Durban Rocks NYE 2025, Jubin Nautiyal July 2026). The Day One Fest page could not be fetched."
+   },
+   {
+    "name": "Blu Blood",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "Not read: the search returned no Blu Blood event pages. The Soil (11 Dec, Suncoast) seen via Time Out Durban, not added."
+   },
+   {
+    "name": "Computicket",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Search results only, as instructed: King's Plate 2027 and Cape Town Met 2027 general access are listed; Metro FM Tap Into 2027 confirmed."
+   },
+   {
+    "name": "Gauteng Tourism",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "J. Cole confirmed (doors 16:00, show 18:00). Events pages had nothing else dated in the window."
+   },
+   {
+    "name": "Time Out Johannesburg",
+    "kind": "research",
+    "status": "ok",
+    "found": 8,
+    "note": "December, carols, NYE and international-acts lists read: Jack White, KAYTRANADA, Soweto in Colours and Kyalami 24H added; J. Cole, Fatboy Slim, Festival of Lights and Kehlani confirmed."
+   },
+   {
+    "name": "Time Out Pretoria",
+    "kind": "research",
+    "status": "ok",
+    "found": 6,
+    "note": "WAV Festival added. SPAR Carols by Candlelight was on 3 Dec (sold out), not 19 Dec, so it was removed. Ndlala Saturday act now listed as TBA; Tyla, Candlelight and Liggiefees confirmed."
+   },
+   {
+    "name": "Time Out Cape Town",
+    "kind": "research",
+    "status": "ok",
+    "found": 8,
+    "note": "Kirstenbosch season, +LIVE+, Brandy and Cape Open Air added; Kirstenbosch NYE confirmed. Milk + Cookies (29 Jan), fabric (16 Jan), Nemzzz (5 Jan) and MCQP's main party (6 Feb) seen but not added: no times yet."
+   },
+   {
+    "name": "Time Out Durban",
+    "kind": "research",
+    "status": "ok",
+    "found": 6,
+    "note": "Carling Knockout final and Summerdaze NYE added; Anywhere In Your City, BIG WEEK, Durban NYE and 031 NYE confirmed."
+   },
+   {
+    "name": "What's On in Joburg",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Soweto in Colours added; Metro FM NYE, Tyla (20:00) and the SPAR Carols date confirmed. Its Fatboy Slim page still shows the old venue."
+   },
+   {
+    "name": "Bizcommunity",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Kirstenbosch season (3 Nov) and +LIVE+ tour articles read. The events calendar was not read."
+   },
+   {
+    "name": "SunBet Arena",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Sun International's Brandy page read: 18 Dec now sold out. Other arena shows confirmed through Time Out; John Legend (20 Feb) is outside the window."
+   },
+   {
+    "name": "Sandton Convention Centre",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "Not read: searches returned only aggregator listings. Meetings Africa 2027 seen but not checked."
+   },
+   {
+    "name": "FNB Stadium",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The venue's own page was not checked. J. Cole and Limp Bizkit confirmed through Gauteng Tourism, Big Concerts and Time Out."
+   },
+   {
+    "name": "CTICC",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Homepage lists ASLM 2026 as 6 to 11 Dec (symposia from 6 Dec). Mining Indaba 2027 added from its own site."
+   },
+   {
+    "name": "GrandWest Grand Arena",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Sun International pages read: Kehlani 17 Dec 20:00 from R915; Brandy 14 Dec added."
+   },
+   {
+    "name": "DHL Stadium",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The venue's own page was not checked. Stormers home games come from Planet Rugby's fixture list; the Stormers pages found were from last season."
+   },
+   {
+    "name": "Durban ICC",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "Not read. John Legend (23 Feb) is outside the window."
+   },
+   {
+    "name": "Moses Mabhida Stadium",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The venue's own page was not checked. The Carling Knockout final was confirmed through TimesLIVE, EWN and Time Out Durban."
+   },
+   {
+    "name": "Kirstenbosch",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Concerts on 13, 27 Dec, 3, 10, 17, 24, 31 Jan, 7 and 14 Feb in Bizcommunity and Time Out; Lira, Kurt Darren and Will Linley added. SANBI's own page was not read."
+   },
+   {
+    "name": "Sun City (Sun International)",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Night of Praise added; Metro FM NYE confirmed. Carols by Candlelight (24 Dec, free) and The Countdown NYE (no times) seen but not added."
+   },
+   {
+    "name": "URC fixtures (Planet Rugby, SABC Sport)",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Stormers v Lions and Sharks v Lions added; Sharks v Bulls (18:30) and Stormers v Bulls (16:00) confirmed. Planet Rugby's 'ITA & SA' column is an hour early in December; SA times are UK time plus two hours. SA Rugby's own site was not read."
+   },
+   {
+    "name": "Champions Cup (Planet Rugby, SA Rugby magazine)",
+    "kind": "research",
+    "status": "ok",
+    "found": 4,
+    "note": "Bulls v Bath, Lions v Exeter and Stormers v Racing 92 added; Lions v Toulouse confirmed. Sharks Challenge Cup home games (12 Dec, 9 Jan) are only in a July article and were not added."
+   },
+   {
+    "name": "PSL fixtures",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Carling Knockout final added. No league Soweto derby in the window (next 13 Mar 2027); Sundowns v Pirates (9 Jan) and Chiefs v Sundowns (6 Feb) have no venue or kick-off yet."
+   },
+   {
+    "name": "Cricket South Africa fixtures",
+    "kind": "research",
+    "status": "ok",
+    "found": 3,
+    "note": "Three England Tests added (confirmed by the ECB). Bangladesh games at Newlands (7 Dec) and Centurion (13 Dec) not added."
+   },
+   {
+    "name": "SA20 (SuperSport, CricTracker)",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Season runs 17 Jan to 21 Feb 2027 with 20 matches in the five cities in the window; two first-week Saturday games added."
+   },
+   {
+    "name": "Wits graduation dates",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "13 ceremonies, 7 to 11 Dec, confirmed; Gordon Harris is the only permitted photographer."
+   },
+   {
+    "name": "UJ graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "No 2027 dates yet; Gordon Harris Photographic is the official 2026 photographer."
+   },
+   {
+    "name": "UP graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Graduation page read: no December 2026 details. The LLM ceremony on 10 Dec is still unconfirmed."
+   },
+   {
+    "name": "Unisa graduations",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The graduations page returned an error."
+   },
+   {
+    "name": "TUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "2027 calendar: graduations 1 Apr to 28 May and 2 to 22 Oct 2027."
+   },
+   {
+    "name": "UCT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Provisional autumn dates 20 to 25 Mar 2027."
+   },
+   {
+    "name": "UWC graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "No December 2026 ceremony; next in April 2027 (dates TBC)."
+   },
+   {
+    "name": "CPUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "No post about the 2026 summer graduation found; the 10 Dec ceremony is still unconfirmed."
+   },
+   {
+    "name": "UKZN graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "2027 sessional dates: ceremonies 3 to 15 May and 13 to 17 Sep 2027."
+   },
+   {
+    "name": "DUT graduations",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Spring 2026 ran 16 and 17 Sep; no summer ceremonies."
+   },
+   {
+    "name": "Big Concerts",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Limp Bizkit confirmed: doors 16:00, Ecca Vandal and Jack Parow."
+   },
+   {
+    "name": "L'Ormarins King's Plate",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Gates 11:00, King's Plate at 16:45, hospitality prices and media contact added."
+   },
+   {
+    "name": "Mining Indaba",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "8 to 11 Feb 2027 at the CTICC; daily hours from the event-information page."
+   },
+   {
+    "name": "V&A Waterfront",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "NYE line-up and viewing spots added."
+   },
+   {
+    "name": "ASLM 2026",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Dates confirmed: 8 to 11 Dec, side symposia 6 and 7 Dec."
+   },
+   {
+    "name": "The Citizen",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Michelin 24H Kyalami schedule and prices."
+   },
+   {
+    "name": "EWN and TimesLIVE",
+    "kind": "research",
+    "status": "ok",
+    "found": 2,
+    "note": "Carling Knockout final venue, kick-off and sell-out; Liquideep joins the Tyla shows."
+   },
+   {
+    "name": "Briefly News",
+    "kind": "research",
+    "status": "ok",
+    "found": 1,
+    "note": "Ndlala Grandeur line-up re-read; no source found for the R14,000 top price, so it was dropped."
+   },
+   {
+    "name": "City of Cape Town",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Tweede Nuwe Jaar releases found are about the January 2026 parade; no 2027 times yet."
+   },
+   {
+    "name": "Atlantic Sun",
+    "kind": "research",
+    "status": "failed",
+    "found": 0,
+    "note": "The stored Tweede Nuwe Jaar article could not be reached this run."
+   },
+   {
+    "name": "Other news and listings",
+    "kind": "research",
+    "status": "ok",
+    "found": 0,
+    "note": "Rio Times, afrik-foot, SA Rugby magazine, SABC Sport, CricTracker, ECB and Cape Town ETC used to cross-check; nothing added from them alone."
+   }
+  ]
  }
 ]
